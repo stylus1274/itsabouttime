@@ -131,6 +131,9 @@ export const articleDates: Record<string, string> = {
 export const defaultLastModified = new Date("2026-08-25T00:00:00+00:00");
 export const pageSitemapLastModified = defaultLastModified.toISOString();
 export const pageDates: Record<string, string> = {
+  "/mechanical-watch-service-overhaul/": "2026-11-29T00:00:00-05:00",
+  "/watch-services/": "2026-11-29T00:00:00-05:00",
+  "/watch-repair-atlanta/": "2026-11-29T00:00:00-05:00",
   "/watch-crystal-replacement/": "2026-11-05T00:00:00-05:00",
   "/sell-your-luxury-watch/": "2026-10-19T00:00:00-04:00",
 };
@@ -139,6 +142,7 @@ export const postSitemapLastModified = new Date(
 ).toISOString();
 
 export const routes = [
+  "/mechanical-watch-service-overhaul/",
   "/how-to-wind-a-manual-watch/",
   "/seiko-kinetic-watch-not-holding-charge/",
   "/does-citizen-eco-drive-need-a-battery/",

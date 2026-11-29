@@ -57,7 +57,7 @@ const body = `
 <h2>When Should You Stop and Request an Inspection?</h2>
 <p>Consider an assessment if:</p>
 <ul><li>The crown suddenly feels different from its usual operation.</li><li>You hear grinding or feel roughness while turning it.</li><li>The crown is loose, bent, or difficult to secure.</li><li>The watch runs only briefly after the correct winding procedure.</li><li>The problem began after a drop or other impact.</li><li>You do not know the condition or service history of an older watch.</li></ul>
-<p>These observations help describe a problem; they do not identify the faulty component on their own.</p>
+<p>These observations help describe a problem; they do not identify the faulty component on their own. Our <a href="/mechanical-watch-service-overhaul/">mechanical watch service and overhaul</a> page explains how an inspection helps distinguish a targeted repair from a full movement service.</p>
 <p>For an inherited piece, bring any service records and explain how long it has been stored. Our approach to <a href="/expert-luxury-watch-repair-and-restoration-for-vintage-timepieces/">vintage watch repair and restoration</a> considers the watch’s condition alongside its originality.</p>
 <div class="iat-pro-tip"><p class="iat-pro-tip-label">Unsure whether the resistance you feel is normal?</p><p><a href="/repair-form/">Request a watch inspection</a> before trying to force the crown.</p></div>
 <h2>Common Winding Mistakes to Avoid</h2>

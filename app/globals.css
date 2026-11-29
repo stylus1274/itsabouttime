@@ -1469,6 +1469,22 @@ a.btn-outline:focus-visible {
   background: #fff;
   color: #1B262C;
 }
+/* Mechanical service uses the existing service template, with the journal FAQ treatment. */
+.mechanical-service .crystal-service__button--gold { color: #171511 !important; }
+.mechanical-service .crystal-service__eyebrow,
+.mechanical-service .crystal-service__section-label { font-size: 14px; }
+.mechanical-service .crystal-service__section-label { color: #806020; }
+.mechanical-service .crystal-service__cta-band .crystal-service__section-label,
+.mechanical-service .crystal-service__final-cta .crystal-service__section-label { color: #d7b575; }
+.mechanical-service a:focus-visible,
+.mechanical-service summary:focus-visible { outline: 3px solid #b08d57; outline-offset: 4px; }
+.mechanical-service__faqs { border-bottom: 1px solid #ddd6c8; }
+.mechanical-service__faqs details { border-top: 1px solid #ddd6c8; }
+.mechanical-service__faqs summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 24px 0; cursor: pointer; list-style: none; font-size: 18px; font-weight: 600; }
+.mechanical-service__faqs summary::-webkit-details-marker { display: none; }
+.mechanical-service__faqs summary span { color: #b08d57; font-size: 26px; flex-shrink: 0; }
+.mechanical-service__faqs details[open] summary span { transform: rotate(45deg); }
+.mechanical-service__faqs details p { margin: 0 0 24px; }
 .crystal-service a {
   color: #8f6b1f;
   text-decoration-thickness: 1px;
