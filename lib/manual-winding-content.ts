@@ -38,7 +38,7 @@ const body = `
 <h3>4. Know when to stop</h3>
 <p>Many manual-wind watches reach a firm stopping point when fully wound. Do not force the crown beyond it.</p>
 <p>However, not every manual movement behaves this way. Grand Seiko’s 9S63 and 9S64, for example, allow continued crown rotation after full winding. Their instructions still discourage excessive operation. That exception is why the <a href="https://www.grand-seiko.com/instructions/html/GS_9S_en/AGFISYcttdhtbn.html">specific movement’s guidance</a> matters more than a universal rule.</p>
-<p>A sudden jam, scraping sensation, or unexpected change in resistance is a reason to stop, not an invitation to turn harder.</p>
+<p>A sudden jam, scraping sensation, or unexpected change in resistance is a reason to stop, not an invitation to turn harder. Our <a href="/watch-crown-stem-repair/">watch crown and stem repair service</a> explains how these problems are assessed.</p>
 <h3>5. Return the crown to its proper position</h3>
 <p>After winding and any necessary setting, restore the crown as directed. If it screws down, engage it gently without forcing the threads.</p>
 <p>Do not operate the crown underwater. A correctly closed crown also does not prove that an older watch’s seals remain effective; <a href="/watch-pressure-test/">watch pressure testing</a> addresses a different question.</p>

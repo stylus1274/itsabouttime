@@ -1,4 +1,5 @@
 import pages from "@/data/pages.json";
+import { addCrownServiceLinks } from "./crown-service-content";
 import { addMechanicalServiceLinks } from "./mechanical-service-content";
 import { windingSlug, makeWindingPage, addWindingBlogFeature } from "./manual-winding-content";
 import { kineticSlug, makeKineticPage, addKineticBlogFeature } from "./seiko-kinetic-content";
@@ -37,5 +38,5 @@ export function getPage(key: string) {
   }
   return key === "sell-your-luxury-watch" && page
     ? { ...page, title: "Sell Your Luxury Watch in Atlanta", html: page.html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/, () => sellWatchContent) }
-    : page ? { ...page, html: addMechanicalServiceLinks(key, addLuminoxRepairLinks(key, addCrystalServiceLinks(key, page.html))) } : page;
+    : page ? { ...page, html: addCrownServiceLinks(key, addMechanicalServiceLinks(key, addLuminoxRepairLinks(key, addCrystalServiceLinks(key, page.html)))) } : page;
 }

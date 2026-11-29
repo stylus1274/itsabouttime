@@ -34,7 +34,7 @@ export const mechanicalServiceContent = `
       <p class="crystal-service__section-label" style="margin-top:28px">Start With the Right Diagnosis</p>
       <h2>Does Your Watch Need a Full Service?</h2>
       <p>A mechanical watch overhaul addresses the movement inside the case, not just its exterior. It typically includes disassembly, cleaning, inspection, lubrication, reassembly, and adjustment, with worn or damaged components addressed as needed.</p>
-      <p>Not every problem requires that level of work. A damaged crown, a timing issue, or an unfamiliar winding routine may call for a different response. Tell us what has changed and bring any service records so the recommendation reflects your watch’s condition.</p>
+      <p>Not every problem requires that level of work. A <a href="/watch-crown-stem-repair/">damaged crown or stem</a>, a timing issue, or an unfamiliar winding routine may call for a different response. Tell us what has changed and bring any service records so the recommendation reflects your watch’s condition.</p>
       <div class="pro-tip"><p><strong>Before your visit:</strong> Note how much time the watch gains or loses, how long it runs after winding, and whether the problem followed an impact or moisture exposure. Do not force a stiff crown. Our guide to <a href="/how-to-wind-a-manual-watch/">winding a manual watch safely</a> explains the basics.</p></div>
     </div>
   </section>
