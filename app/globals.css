@@ -1512,6 +1512,48 @@ a.btn-outline:focus-visible {
   height: 100%;
   object-fit: cover;
 }
+/* Keep the square workshop portrait intact instead of cropping it as a banner. */
+.crown-service .crystal-service__hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 48px;
+  padding: 64px max(24px, calc((100% - 1120px) / 2));
+  min-height: 0;
+}
+.crown-service .crystal-service__hero-overlay {
+  display: none;
+}
+.crown-service .crystal-service__hero-image {
+  position: static;
+  grid-column: 2;
+  grid-row: 1;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 16px;
+}
+.crown-service .crystal-service__hero-inner {
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+  padding: 0;
+}
+.crown-service .crystal-service__hero h1 {
+  font-size: clamp(38px, 4vw, 56px);
+}
+@media (max-width: 800px) {
+  .crown-service .crystal-service__hero {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 48px 20px;
+    gap: 32px;
+  }
+  .crown-service .crystal-service__hero-image {
+    grid-column: 1;
+    grid-row: 2;
+    max-width: 520px;
+    justify-self: center;
+  }
+}
 .crystal-service__hero-overlay {
   position: absolute;
   inset: 0;
