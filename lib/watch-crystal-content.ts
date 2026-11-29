@@ -54,13 +54,13 @@ export const watchCrystalContent = `
         </article>
       </div>
 
-      <div class="post-table-wrapper crystal-service__table-wrap">
+      <div class="post-table-wrapper crystal-service__table-wrap" role="region" aria-label="Watch crystal comparison. Scroll horizontally on smaller screens." tabindex="0">
         <table class="post-table">
           <thead>
             <tr>
-              <th>Crystal Type</th>
-              <th>Common Damage</th>
-              <th>Typical Approach</th>
+              <th scope="col">Crystal Type</th>
+              <th scope="col">Common Damage</th>
+              <th scope="col">Typical Approach</th>
             </tr>
           </thead>
           <tbody>
