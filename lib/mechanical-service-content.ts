@@ -71,7 +71,7 @@ export const mechanicalServiceContent = `
         <p>Older watches require additional discussion about parts availability and originality. Tell us if preserving the dial, hands, or case finish is a priority. Movement servicing should not be confused with automatic approval for cosmetic restoration.</p>
         <p>Explore our approach to <a href="/expert-luxury-watch-repair-and-restoration-for-vintage-timepieces/">vintage watch repair and restoration</a>, or see our <a href="/omega-watch-repair-atlanta/">Omega watch repair</a> and <a href="/hamilton-watch-repair-atlanta/">Hamilton watch repair</a> pages for brand-specific context.</p>
       </div>
-      <figure class="crystal-service__image-card"><img src="/assets/blog-gloved-inspection-optimized.webp" width="1200" height="800" loading="lazy" decoding="async" alt="A gloved specialist examining a wristwatch" /><figcaption>The watch’s condition and construction guide the service recommendation.</figcaption></figure>
+      <figure class="crystal-service__image-card"><img src="/assets/pages/watch-repair-brookhaven-workbench-optimized.webp" width="2400" height="1602" loading="lazy" decoding="async" alt="It’s About Time watchmaker working at a microscope beside a watch winding machine" style="height:auto;aspect-ratio:auto;object-fit:contain;" /><figcaption>Mechanical watch care at the It’s About Time workshop.</figcaption></figure>
     </div>
   </section>
   <section class="crystal-service__section crystal-service__types">
