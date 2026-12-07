@@ -3,6 +3,7 @@ import type { MetadataRoute } from "next";
 export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://itsabouttime-psi.vercel.app").replace(/\/$/, "");
 
 export const articleDates: Record<string, string> = {
+  "/watch-gasket-replacement/": "2026-12-07T00:00:00-05:00",
   "/how-to-wind-a-manual-watch/": "2026-11-28T00:00:00-05:00",
   "/seiko-kinetic-watch-not-holding-charge/": "2026-11-27T00:00:00-05:00",
   "/does-citizen-eco-drive-need-a-battery/": "2026-11-18T00:00:00-05:00",
@@ -143,6 +144,7 @@ export const postSitemapLastModified = new Date(
 ).toISOString();
 
 export const routes = [
+  "/watch-gasket-replacement/",
   "/watch-crown-stem-repair/",
   "/mechanical-watch-service-overhaul/",
   "/how-to-wind-a-manual-watch/",

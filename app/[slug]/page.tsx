@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { gasketSlug, gasketTitle, gasketDescription, gasketImage, gasketImageAlt, gasketFaqs } from '@/lib/gasket-content';
 import { windingSlug, windingTitle, windingMetaTitle, windingDescription, windingImage, windingImageAlt } from "@/lib/manual-winding-content";
 import { kineticSlug, kineticTitle, kineticDescription, kineticImage, kineticImageAlt } from "@/lib/seiko-kinetic-content";
 import { citizenBatteryTitle, citizenBatteryDescription, citizenBatteryImage } from "@/lib/citizen-eco-drive-content";
@@ -17,6 +18,13 @@ type Faq = readonly [name: string, answer: string];
 type ArticleSeo = FallbackArticleSeo;
 
 const articleSeo: Record<string, ArticleSeo> = {
+  [gasketSlug]: {
+    title: 'Watch Gasket Replacement & Seal Testing | It’s About Time',
+    headline: gasketTitle, description: gasketDescription, path: `/${gasketSlug}/`,
+    image: gasketImage, imageWidth: 1601, imageHeight: 1596, imageAlt: gasketImageAlt,
+    publishedTime: '2026-12-07T00:00:00-05:00', modifiedTime: '2026-12-07T00:00:00-05:00',
+    section: 'Watch Care', keywords: ['watch gasket replacement', 'watch seals', 'watch failed pressure test'], faqs: gasketFaqs,
+  },
   [windingSlug]: {
     title: windingMetaTitle,
     headline: windingTitle,

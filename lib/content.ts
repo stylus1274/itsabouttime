@@ -1,4 +1,5 @@
 import pages from "@/data/pages.json";
+import { gasketSlug, makeGasketPage, addGasketBlogFeature } from './gasket-content';
 import { refreshPressureTesting } from "./pressure-test-refresh";
 import { refreshBatteryLinks } from "./battery-service-content";
 import { addCrownServiceLinks } from "./crown-service-content";
@@ -19,9 +20,11 @@ import { inheritedWatchSlug } from "./inherited-watch-content";
 const cmsManagedArticles = new Set([windingSlug, kineticSlug, citizenBatterySlug, inheritedWatchSlug]);
 
 export type PageKey = keyof typeof pages;
-export const slugs = Object.keys(pages).filter((key) => key !== "home");
+export const slugs = [...Object.keys(pages).filter((key) => key !== "home"), gasketSlug];
 
 export function getPage(key: string) {
+  if (key === gasketSlug) return makeGasketPage(pages['how-to-wind-a-manual-watch'].html);
+  if (key === 'blog') return {...pages.blog, html:addGasketBlogFeature(pages.blog.html)};
   const page = (pages as Record<string, { title: string; html: string; source: string }>)[key];
   if (cmsManagedArticles.has(key) || key === "blog") return page;
   if (key === "g-shock-watch-repair" && page) return { ...page, html: refreshGshockRepair(page.html) };
