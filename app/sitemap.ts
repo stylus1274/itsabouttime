@@ -104,13 +104,12 @@ export const articleDates: Record<string, string> = {
   "/g-shock-watch-repair-common-problems-fixes/": "2026-11-18T00:00:00+00:00",
   "/luxury-watch-collecting-for-beginners-2026/": "2026-02-11T15:16:41+00:00",
   "/ultimate-guide-to-luxury-watches-2026/": "2026-02-05T22:45:14+00:00",
-  "/watch-battery-replacement-johns-creek-ga/": "2026-02-03T14:45:36+00:00",
   "/common-cartier-watch-problems-and-when-to-seek-professional-repair/": "2026-01-29T12:27:11+00:00",
   "/cartier-watch-repair-complete-faq-guide/": "2026-01-27T22:08:26+00:00",
   "/spot-fake-luxury-watch/": "2026-08-03T20:53:21+00:00",
   "/the-difference-between-entry-level-and-high-end-luxury-watches/": "2026-08-03T20:52:40+00:00",
   "/hamilton-watch-repair/": "2026-07-07T17:37:30+00:00",
-  "/watch-battery-replacement-in-atlanta/": "2026-04-08T17:36:57+00:00",
+  "/watch-battery-replacement-in-atlanta/": "2026-12-07T00:00:00-05:00",
   "/vintage-watch-crystal-replacement-value/": "2026-03-26T19:14:01+00:00",
   "/why-taking-rolex-to-unauthorized-jeweler-costs-more/": "2026-08-03T20:54:41+00:00",
   "/watch-pressure-test/": "2026-08-03T20:54:29+00:00",
@@ -131,6 +130,7 @@ export const articleDates: Record<string, string> = {
 export const defaultLastModified = new Date("2026-08-25T00:00:00+00:00");
 export const pageSitemapLastModified = defaultLastModified.toISOString();
 export const pageDates: Record<string, string> = {
+  "/watch-battery-replacement-johns-creek-ga/": "2026-12-07T00:00:00-05:00",
   "/watch-crown-stem-repair/": "2026-11-29T00:00:00-05:00",
   "/mechanical-watch-service-overhaul/": "2026-11-29T00:00:00-05:00",
   "/watch-services/": "2026-11-29T00:00:00-05:00",
