@@ -112,7 +112,7 @@ export const articleDates: Record<string, string> = {
   "/watch-battery-replacement-in-atlanta/": "2026-12-07T00:00:00-05:00",
   "/vintage-watch-crystal-replacement-value/": "2026-03-26T19:14:01+00:00",
   "/why-taking-rolex-to-unauthorized-jeweler-costs-more/": "2026-08-03T20:54:41+00:00",
-  "/watch-pressure-test/": "2026-08-03T20:54:29+00:00",
+  "/watch-pressure-test/": "2026-12-07T00:00:00-05:00",
   "/how-to-ship-watch-for-repair/": "2026-08-03T20:53:59+00:00",
   "/foggy-watch-face-causes/": "2026-08-03T20:53:48+00:00",
   "/top-10-luxury-watch-brands-2026/": "2026-08-03T20:53:36+00:00",

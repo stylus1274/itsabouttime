@@ -311,7 +311,7 @@ const articleSeo: Record<string, ArticleSeo> = {
     imageHeight: 768,
     imageAlt: "Watch undergoing a professional pressure test in a testing machine",
     publishedTime: "2026-04-05T00:00:00-04:00",
-    modifiedTime: "2026-08-03T20:54:29+00:00",
+    modifiedTime: "2026-12-07T00:00:00-05:00",
     section: "Watch Care",
     keywords: ["watch pressure test", "water resistance test", "watch gasket test", "dive watch pressure test", "watch repair Johns Creek"],
     faqs: [["Does a pressure test need an authorized service center?", "Not necessarily, but the technician must have appropriate calibrated equipment and know how to act on the result."], ["Can any watch be pressure tested?", "Most watches with water-resistance ratings can be tested. Very low-rated dress watches are sometimes excluded."], ["How often should I test a dive watch?", "Once a year is a common recommendation for watches worn regularly in water."], ["Does a pressure test include the crown?", "Yes. The crown and sealing tube are evaluated along with the rest of the case."]]
