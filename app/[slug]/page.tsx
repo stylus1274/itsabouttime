@@ -21,7 +21,7 @@ const articleSeo: Record<string, ArticleSeo> = {
   [gasketSlug]: {
     title: 'Watch Gasket Replacement & Seal Testing | It’s About Time',
     headline: gasketTitle, description: gasketDescription, path: `/${gasketSlug}/`,
-    image: gasketImage, imageWidth: 1601, imageHeight: 1596, imageAlt: gasketImageAlt,
+    image: gasketImage, imageWidth: 1280, imageHeight: 853, imageAlt: gasketImageAlt,
     publishedTime: '2026-12-07T00:00:00-05:00', modifiedTime: '2026-12-07T00:00:00-05:00',
     section: 'Watch Care', keywords: ['watch gasket replacement', 'watch seals', 'watch failed pressure test'], faqs: gasketFaqs,
   },

@@ -3,8 +3,8 @@ import { windingTitle, windingDescription } from './manual-winding-content';
 export const gasketSlug = 'watch-gasket-replacement';
 export const gasketTitle = 'Watch Gasket Replacement: When New Seals Are Needed and Why Testing Matters';
 export const gasketDescription = 'Learn when watch gaskets need replacement, what a failed pressure test means, and why new seals require assessment. Visit our Johns Creek workshop.';
-export const gasketImage = '/assets/watchmaker-portrait.jpg';
-export const gasketImageAlt = 'Watchmakers examining a watch at the It’s About Time workshop';
+export const gasketImage = '/assets/articles/source-hero-repair-humidity-watch-damage.webp';
+export const gasketImageAlt = 'Condensation visible beneath the crystal of a Rolex watch';
 export const gasketFaqs = [
   ['Does every battery replacement require a new gasket?', 'Not automatically. The relevant seal should be assessed, with replacement determined by its condition and the service requirements for that watch.'],
   ['Can a watch fail a pressure test even with a new gasket?', 'Yes. Another seal, a damaged component, an unsuitable fit, or a compromised sealing surface may still affect the result.'],
@@ -68,6 +68,6 @@ export function makeGasketPage(template: string) {
 export function addGasketBlogFeature(html: string) {
   const card = html.match(/<section data-manual-winding-post[\s\S]*?<\/section>/)?.[0];
   if (!card) throw new Error('Existing blog feature template missing');
-  const feature = card.replace('data-manual-winding-post','data-gasket-post').replaceAll('/how-to-wind-a-manual-watch/',`/${gasketSlug}/`).replaceAll(windingTitle,gasketTitle).replaceAll(windingDescription,gasketDescription).replaceAll('/assets/blog-hamilton-field.png',gasketImage).replaceAll('Hamilton field watch on a green fabric strap with its winding crown visible',gasketImageAlt).replace('width="1300" height="600"','width="1601" height="1596"').replaceAll('November 28, 2026','December 7, 2026').replace('Read the Winding Guide','Read the Gasket Guide');
+  const feature = card.replace('data-manual-winding-post','data-gasket-post').replaceAll('/how-to-wind-a-manual-watch/',`/${gasketSlug}/`).replaceAll(windingTitle,gasketTitle).replaceAll(windingDescription,gasketDescription).replaceAll('/assets/blog-hamilton-field.png',gasketImage).replaceAll('Hamilton field watch on a green fabric strap with its winding crown visible',gasketImageAlt).replace('width="1300" height="600"','width="1280" height="853"').replaceAll('November 28, 2026','December 7, 2026').replace('Read the Winding Guide','Read the Gasket Guide');
   return html.replace(card,feature+card);
 }
