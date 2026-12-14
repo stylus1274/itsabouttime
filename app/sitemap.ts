@@ -129,7 +129,6 @@ export const articleDates: Record<string, string> = {
 };
 
 export const defaultLastModified = new Date("2026-08-25T00:00:00+00:00");
-export const pageSitemapLastModified = defaultLastModified.toISOString();
 export const pageDates: Record<string, string> = {
   "/watch-battery-replacement-johns-creek-ga/": "2026-12-07T00:00:00-05:00",
   "/watch-crown-stem-repair/": "2026-11-29T00:00:00-05:00",
@@ -139,9 +138,6 @@ export const pageDates: Record<string, string> = {
   "/watch-crystal-replacement/": "2026-11-05T00:00:00-05:00",
   "/sell-your-luxury-watch/": "2026-10-19T00:00:00-04:00",
 };
-export const postSitemapLastModified = new Date(
-  Math.max(...Object.values(articleDates).map((date) => new Date(date).getTime()))
-).toISOString();
 
 export const routes = [
   "/watch-gasket-replacement/",
@@ -351,10 +347,51 @@ export const routes = [
   "/distinctive-features-that-make-the-benrus-sky-chief-a-collectible/"
 ];
 
+// Keep modification history separate from original article publication dates.
+const linkedDecember14 = new Set([
+  "/5-signs-its-time-to-replace-your-watch-battery/",
+  "/baume-and-mercier-watches-and-repairs/",
+  "/baume-and-mercier-watches/",
+  "/can-baume-mercier-watches-be-repaired/",
+  "/cartier-watch-repair-cumming/",
+  "/citizen-watches-at-its-about-time-inc-authorized-dealer-cumming/",
+  "/foggy-watch-face-causes/",
+  "/how-often-should-you-service-a-nomos-watch/",
+  "/humidity-watch-damage-signs/",
+  "/nomos-authorized-watch-repair-atlanta/",
+  "/nomos-watch-repair-atlanta/",
+  "/the-most-common-repairs-for-longines-watches-and-how-we-fix-them/",
+  "/watch-battery-replacement-in-atlanta/",
+  "/watch-battery-replacement-in-cumming/",
+  "/watch-pressure-test/",
+  "/watch-repair-atlanta/",
+  "/watch-repair-cumming/",
+  "/watch-repair-services/",
+  "/watch-repairs/",
+  "/watch-services/",
+  "/water-damage-and-watches-key-insights/",
+]);
+
+export function modifiedAt(route: string) {
+  const recorded = new Date(articleDates[route] ?? pageDates[route] ?? defaultLastModified);
+  if (!linkedDecember14.has(route)) return recorded;
+  return new Date(Math.max(recorded.getTime(), Date.parse("2026-12-14T00:00:00-05:00")));
+}
+
+export const pageRoutes = routes.filter(route => !articleDates[route]);
+export const articleRoutes = routes.filter(route => Boolean(articleDates[route]));
+
+function latestModification(entries: string[]) {
+  return new Date(Math.max(...entries.map(route => modifiedAt(route).getTime()))).toISOString();
+}
+
+export const pageSitemapLastModified = latestModification(pageRoutes);
+export const postSitemapLastModified = latestModification(articleRoutes);
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return routes.map((route) => ({
     url: `${siteUrl}${route}`,
-    lastModified: new Date(articleDates[route] ?? pageDates[route] ?? defaultLastModified),
+    lastModified: modifiedAt(route),
     changeFrequency: articleDates[route] ? "monthly" : "weekly",
     priority: route === "" ? 1 : articleDates[route] ? 0.8 : 0.7
   }));
