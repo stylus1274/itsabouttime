@@ -16,8 +16,8 @@ const links: Record<string, [string, string]> = {
     "Longines watch repair requires",
     'Before bringing your watch in, see <a href="/longines-watch-repair-atlanta/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">how to prepare for Longines watch repair in Atlanta</a>, including which records to bring.',
   ],
-  "luxury-watch-repair-atlanta": [
-    "Brands like Longines",
+  "watch-repair-atlanta": [
+    "Our team services a wide range",
     'For a closer look at the process, our <a href="/longines-watch-repair-atlanta/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Atlanta Longines repair guide</a> walks through choosing a workshop and preparing your watch for service.',
   ],
   "watch-repair-services": [
