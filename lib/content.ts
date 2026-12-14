@@ -1,5 +1,6 @@
 import pages from "@/data/pages.json";
 import { addContextualLinks } from "./contextual-links";
+import { optimizeImageLoading } from "./image-loading";
 import { gasketSlug, makeGasketPage, addGasketBlogFeature } from './gasket-content';
 import { refreshPressureTesting } from "./pressure-test-refresh";
 import { refreshBatteryLinks } from "./battery-service-content";
@@ -25,7 +26,7 @@ export const slugs = [...Object.keys(pages).filter((key) => key !== "home"), gas
 
 export function getPage(key: string) {
   const page = getBasePage(key);
-  return page && { ...page, html: addContextualLinks(key, page.html) };
+  return page && { ...page, html: optimizeImageLoading(addContextualLinks(key, page.html)) };
 }
 
 function getBasePage(key: string) {
