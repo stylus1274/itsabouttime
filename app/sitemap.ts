@@ -130,6 +130,7 @@ export const articleDates: Record<string, string> = {
 
 export const defaultLastModified = new Date("2026-08-25T00:00:00+00:00");
 export const pageDates: Record<string, string> = {
+  "/watch-cleaning-polishing/": "2026-12-18T00:00:00-05:00",
   "/watch-battery-replacement-johns-creek-ga/": "2026-12-07T00:00:00-05:00",
   "/watch-crown-stem-repair/": "2026-11-29T00:00:00-05:00",
   "/mechanical-watch-service-overhaul/": "2026-11-29T00:00:00-05:00",
@@ -151,6 +152,7 @@ export const routes = [
   "/watch-repairs/",
   "/watch-services/",
   "/watch-crystal-replacement/",
+  "/watch-cleaning-polishing/",
   "/watch-sales/",
   "/contact/",
   "/repair-form/",
@@ -374,6 +376,7 @@ const linkedDecember14 = new Set([
 
 export function modifiedAt(route: string) {
   const recorded = new Date(articleDates[route] ?? pageDates[route] ?? defaultLastModified);
+  if (["/workshop/", "/watch-services/", "/watch-repair-atlanta/", "/caring-for-your-watch-between-repairs/"].includes(route)) return new Date(Math.max(recorded.getTime(), Date.parse("2026-12-18T00:00:00-05:00")));
   if (!linkedDecember14.has(route)) return recorded;
   return new Date(Math.max(recorded.getTime(), Date.parse("2026-12-14T00:00:00-05:00")));
 }
