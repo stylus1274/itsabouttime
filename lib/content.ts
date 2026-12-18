@@ -26,7 +26,7 @@ export const slugs = [...Object.keys(pages).filter((key) => key !== "home"), gas
 
 export function getPage(key: string) {
   const page = getBasePage(key);
-  return page && { ...page, html: optimizeImageLoading(addContextualLinks(key, page.html)) };
+  return page && { ...page, html: optimizeImageLoading(addPolishingLinks(key, addContextualLinks(key, page.html))) };
 }
 
 function getBasePage(key: string) {
@@ -51,4 +51,14 @@ function getBasePage(key: string) {
   return key === "sell-your-luxury-watch" && page
     ? { ...page, title: "Sell Your Luxury Watch in Atlanta", html: page.html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/, () => sellWatchContent) }
     : page ? { ...page, html: refreshPressureTesting(key, refreshBatteryLinks(key, addCrownServiceLinks(key, addMechanicalServiceLinks(key, addLuminoxRepairLinks(key, addCrystalServiceLinks(key, page.html)))))) } : page;
+}
+
+// Connect relevant existing pages to the dedicated exterior-care service.
+function addPolishingLinks(key: string, html: string): string {
+  const link = '<a href="/watch-cleaning-polishing/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">';
+  if (key === "workshop") return html.replace("Professional case and band polishing, crystal replacement", `${link}Professional case and band polishing</a>, crystal replacement`);
+  if (key === "watch-services") return html.replace("strap fitting, bracelet sizing, and routine attention", `strap fitting, bracelet sizing, ${link}watch cleaning and polishing</a>, and routine attention`);
+  if (key === "watch-repair-atlanta") return html.replace("Care for scratched or damaged cases and crystals to help restore your watch’s original brilliance.</a>", `Care for scratched or damaged crystals.</a> Explore our ${link}watch case cleaning and polishing</a> for exterior finishes.`);
+  if (key === "caring-for-your-watch-between-repairs") return html.replace("Our watch buffing services can help restore the surface.", `Our ${link}watch cleaning and polishing services</a> can help evaluate suitable exterior refinishing.`);
+  return html;
 }
